@@ -1,0 +1,17 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace CarRacing
+{
+    public class SportCar : Car
+    {
+        public  SportCar(string stamp,string model) : base(stamp, model){}
+
+        public override void UpdateSpeed()
+        {
+            Random rnd = new Random();
+            CurrentSpeed = rnd.Next(1, 341);
+        }
+    }
+}
